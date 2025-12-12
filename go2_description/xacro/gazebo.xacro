@@ -78,7 +78,7 @@
         <update_rate>100</update_rate>
         <plugin name="contactPlugin" filename="libunitreeFootContactPlugin.so"/>
         <contact>
-            <collision>FR_calf_fixed_joint_lump__FR_foot_collision_1</collision>
+            <collision>FR_calf_fixed_joint_lump__FR_foot_collision_3</collision>
         </contact>
         </sensor>
     </gazebo>
@@ -87,7 +87,7 @@
         <update_rate>100</update_rate>
         <plugin name="contactPlugin" filename="libunitreeFootContactPlugin.so"/>
         <contact>
-            <collision>FL_calf_fixed_joint_lump__FL_foot_collision_1</collision>
+            <collision>FL_calf_fixed_joint_lump__FL_foot_collision_3</collision>
         </contact>
         </sensor>
     </gazebo>
@@ -96,7 +96,7 @@
         <update_rate>100</update_rate>
         <plugin name="contactPlugin" filename="libunitreeFootContactPlugin.so"/>
         <contact>
-            <collision>RR_calf_fixed_joint_lump__RR_foot_collision_1</collision>
+            <collision>RR_calf_fixed_joint_lump__RR_foot_collision_3</collision>
         </contact>
         </sensor>
     </gazebo>
@@ -105,7 +105,7 @@
         <update_rate>100</update_rate>
         <plugin name="contactPlugin" filename="libunitreeFootContactPlugin.so"/>
         <contact>
-            <collision>RL_calf_fixed_joint_lump__RL_foot_collision_1</collision>
+            <collision>RL_calf_fixed_joint_lump__RL_foot_collision_3</collision>
         </contact>
         </sensor>
     </gazebo>
